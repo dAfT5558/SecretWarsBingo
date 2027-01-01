@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doom's Secret Wars List</title>
+<style>
+:root{--gold:#efbd36;--paper:#fffdf5;--green:#28764e;--red:#c74342;--rule:#d0cec3}
+*{box-sizing:border-box}body{margin:0;padding:25px 14px 50px;background:linear-gradient(135deg,#f9d879,#efbd36 60%,#e4a51d);color:#29271f;font-family:Georgia,serif}
+.wrap{max-width:850px;margin:auto}.title{text-align:center;color:#a83236;font:900 clamp(2rem,6vw,3.3rem)/1 "Trebuchet MS",sans-serif;letter-spacing:-.06em;text-transform:uppercase;transform:rotate(-2deg);margin:12px 0 28px;text-shadow:1px 1px #fff0c8}.title small{display:block;font-size:.38em;letter-spacing:.12em;text-decoration:underline;margin-top:10px}
+.paper{position:relative;padding:28px 25px 34px 70px;min-height:620px;background-color:var(--paper);background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 47px,var(--rule) 48px,transparent 49px);border:1px solid #d4cdbb;box-shadow:0 15px 35px #704b1d55;transform:rotate(-.7deg)}
+.paper:before{content:"";position:absolute;left:22px;top:0;bottom:0;width:1px;background:#e0aaa2}.holes{position:absolute;left:8px;top:30px;bottom:25px;display:flex;flex-direction:column;justify-content:space-around}.hole{width:24px;height:24px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe17b 0 40%,#d69c28 64%,#65563c 70%,#f4d78c 77%);border:2px solid #6b5b43}
+.paper h1{width:max-content;max-width:100%;margin:0 0 13px;color:var(--red);font:900 clamp(1.4rem,4vw,2.4rem)/1.1 "Trebuchet MS",sans-serif;text-transform:uppercase;border-bottom:5px solid var(--red);padding:0 8px 8px 0;transform:rotate(-1deg)}.intro{margin:-4px 0 14px;color:#79664b;font-style:italic}
+.entry{min-height:49px;display:flex;align-items:center}.entry button{position:relative;border:0;background:transparent;color:var(--green);padding:3px 5px;text-align:left;cursor:pointer;font:700 clamp(1.18rem,3.2vw,1.72rem)/1.15 "Segoe Print","Bradley Hand","Comic Sans MS",cursive;letter-spacing:-.055em;transform:rotate(-.4deg)}.entry button:hover{text-decoration:underline wavy;text-underline-offset:5px}.actor{display:block;margin-top:2px;color:#69846d;font:italic .78rem Georgia;letter-spacing:0}
+.entry.scratched button:after{content:"";position:absolute;left:-3px;right:-5px;top:48%;height:4px;border-radius:50%;background:#28764e;transform:rotate(-5deg);box-shadow:0 2px #28764e;pointer-events:none}.entry.dead button:before{content:"";position:absolute;left:0;right:-2px;top:58%;height:2px;background:#28764e;transform:rotate(4deg);pointer-events:none}
+.status{margin-left:auto;padding-right:8px;color:#8b806e;font:italic .68rem Georgia;opacity:0}.entry.predicted .status{opacity:1}.extras{margin:28px 0 8px;padding:14px 12px 12px;border-top:2px dashed #c9c1ae}.extras h2{margin:0 0 6px;color:#a93636;font:900 1.05rem "Trebuchet MS",sans-serif;text-transform:uppercase;letter-spacing:.04em}.extras p{margin:0 0 10px;color:#7c705c;font:italic .82rem Georgia}.extra-form{display:flex;gap:8px;flex-wrap:wrap}.extra-form input{flex:1 1 190px;min-width:0;padding:10px 11px;border:1px solid #c9bea4;background:#fffef9;color:#383329;font:.9rem Georgia;border-radius:2px}.extra-form button,.export{border:0;background:#28764e;color:white;padding:10px 13px;font:800 .78rem "Trebuchet MS",sans-serif;cursor:pointer}.extra-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}.extra-chip{display:inline-flex;align-items:center;gap:7px;padding:5px 8px;background:#f2eddf;border:1px solid #d4c9ad;color:#28764e;font:italic .9rem "Segoe Print","Bradley Hand",cursive}.extra-chip button{border:0;background:none;color:#a33b3b;font:bold 1rem Arial;cursor:pointer;padding:0 2px}.paper-actions{display:flex;justify-content:flex-end;margin-top:18px}.export{background:#a93636}.foot{margin-top:22px;color:#8c806e;font:italic .76rem Georgia}.legend{text-align:center;color:#73541a;font: .75rem "Trebuchet MS",sans-serif;margin:20px auto}
+.backdrop{display:none;position:fixed;inset:0;z-index:5;background:#17130edb;padding:16px;align-items:center;justify-content:center}.backdrop.open{display:flex}.modal{position:relative;width:min(450px,100%);padding:19px;background:#fffdf6;border:2px solid #cdbf9c;box-shadow:0 18px 60px #0008;transform:rotate(-.4deg)}.close{position:absolute;right:8px;top:5px;border:0;background:none;color:#756b5a;font:1.6rem Arial;cursor:pointer}.modal-head{display:flex;align-items:center;gap:15px;padding-right:25px}.portrait{width:108px;height:128px;flex:0 0 108px;display:grid;place-items:center;text-align:center;color:#95886e;background:repeating-linear-gradient(135deg,#eee9dc,#eee9dc 8px,#faf6eb 8px,#faf6eb 16px);border:2px dashed #b8ad91;font:700 .7rem "Trebuchet MS",sans-serif;padding:8px}.modal h2{margin:0 0 5px;color:var(--green);font:900 1.5rem "Trebuchet MS",sans-serif}.actorline{color:#71846d;font:italic .9rem Georgia}.bio{margin:14px 0;color:#5d584d;font:.9rem/1.4 Georgia}.prompt{border-top:1px solid #d7d0bf;padding-top:12px;margin:0 0 9px;color:#a93636;font:900 .76rem "Trebuchet MS",sans-serif;letter-spacing:.08em;text-transform:uppercase}.options{display:grid;gap:7px}.option{display:flex;align-items:center;gap:9px;padding:9px;border:1px solid #ded7c6;background:#fffefa;cursor:pointer;font:.88rem "Trebuchet MS",sans-serif}.option:hover{background:#f4f0e4}.option input{accent-color:var(--green)}.actions{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px}.save{border:0;background:var(--green);color:white;padding:10px 16px;font:800 .83rem "Trebuchet MS",sans-serif;cursor:pointer}.save:disabled{opacity:.45;cursor:not-allowed}.clear{border:0;background:none;color:#9b3939;text-decoration:underline;cursor:pointer;font:.78rem Georgia}
+@media(max-width:520px){body{padding:18px 8px 35px}.paper{padding:23px 12px 28px 49px}.paper:before{left:17px}.holes{left:6px}.hole{width:19px;height:19px}.portrait{width:88px;height:108px;flex-basis:88px}.modal{padding:15px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="title">Doom's List<small>Collect them all</small></header>
+<h1>Make your predictions</h1><p class="intro">Deep in Lord Doom's archive chambers in the Battleworld, you found his collectibles list. Who lives and who dies is up to you. Some collectibles are already dead (the ones that are scratched by default), so you also need to consider if they are to be revived or not.</p>
+<p class="intro">This list is based on the one Robert Downey Jr. posted on his Instagram on Christmas ("Victor's Xmas List") following Doomsday's release. Not all characters from that list may actually come back (especially due to real life reasons), but for purposes of this act, we're assuming that ALL characters in the list WILL come back in Secret Wars.</p>
+<p class="intro">Make sure to save your guesses once you're done. It's gonna be fun to look at them after Secret Wars releases.</p>
+<main class="paper">
+<div class="holes" aria-hidden="true"><i class="hole"></i><i class="hole"></i><i class="hole"></i><i class="hole"></i><i class="hole"></i><i class="hole"></i><i class="hole"></i><i class="hole"></i><i class="hole"></i><i class="hole"></i></div>
+<section id="list" aria-label="Doom's character list"></section>
+<section class="extras" aria-labelledby="extrasHeading">
+<h2 id="extrasHeading">Names Doom should add</h2>
+<p>Think someone else will appear in Secret Wars? Add their name here, and Doom will collect them off-camera.</p>
+<form class="extra-form" id="extraForm">
+<input id="extraName" type="text" maxlength="80" placeholder="Enter a character's name…" autocomplete="off" aria-label="Additional character name">
+<button type="submit">Add name</button>
+</form>
+<div class="extra-list" id="extraList" aria-live="polite"></div>
+</section>
+<div class="paper-actions"><button class="export" id="exportBtn" type="button">Save Doom's predictions (.txt)</button></div>
+<p class="foot">Click a name to determine their fate. Doom remembers everything.</p>
+</main>
+<div class="legend">— Scratched names have had their fate predicted by Doom —</div>
+</div>
+<div class="backdrop" id="backdrop" role="dialog" aria-modal="true" aria-labelledby="modalName">
+<section class="modal">
+<button class="close" id="close" aria-label="Close">×</button>
+<div class="modal-head"><div class="portrait" id="portrait">CHARACTER<br>IMAGE GOES HERE</div><div><h2 id="modalName"></h2><div class="actorline" id="actor"></div></div></div>
+<p class="bio" id="bio"></p><h3 class="prompt">Doom's prediction</h3>
+<div class="options" id="options"></div>
+<div class="actions"><button class="clear" id="clear">Clear prediction</button><button class="save" id="save" disabled>Confirm fate</button></div>
+</section>
+</div>
+<script>
+  
+const characters = [
+ {id:"tony",name:"Tony",popupName:"Tony Stark",actor:"Robert Downey Jr.",bio:"The Tony Stark variant that shows up at the end of Doomsday.",image:"tony.jpg"},
+ {id:"valkyrie",name:"Valkyrie",actor:"Tessa Thompson",bio:"King of New Asgard.",image:"valkyrie.jpg"},
+ {id:"ororo",name:"Ororo",popupName:"Ororo Munroe",actor:"Halle Berry",bio:"A.K.A. Storm, member of the X-Men.",image:"ororo.jpg"},
+ {id:"groot",name:"Groot",actor:"Vin Diesel",bio:"Member of the Guardians of the Galaxy.",image:"groot.jpg"},
+ {id:"vision",name:"Vision",actor:"Paul Bettany",bio:"The White Vision, who has accepted himself as the true Vision.",image:"vision.jpg"},
+ {id:"joaquin",name:"Joaquin",popupName:"Joaquín Torres",actor:"Danny Ramírez",bio:"A.K.A. Falcon, member of the Avengers.",image:"joaquin.jpg"},
+ {id:"cassie",name:"Cassie",popupName:"Cassie Lang",actor:"Kathryn Newton",bio:"A.K.A. Stature, Ant-Man's daughter.",image:"cassie.jpg"},
+ {id:"sue",name:"Sue",popupName:"Susan Storm",actor:"Vanessa Kirby",bio:"A.K.A. Invisible Woman, member of the Fantastic Four.",image:"sue.jpg"},
+ {id:"scott-s",name:"Scott S.",popupName:"Scott Summers",actor:"James Marsden",bio:"A.K.A. Cyclops, leader of the X-Men. This character died in Doomsday.",alreadyDead:true,image:"scott-s.jpg"},
+ {id:"shalla-bal",name:"Shalla-Bal",actor:"Julia Garner",bio:"Herald of Galactus.",image:"shalla-bal.jpg"},
+ {id:"hope",name:"Hope",popupName:"Hope Van Dyne",actor:"Evangeline Lilly",bio:"A.K.A. the Wasp, Hank Pym's daughter.",image:"hope.jpg"},
+ {id:"happy",name:"Happy",popupName:"Happy Hogan",actor:"Jon Favreau",bio:"Head of Security at Stark Industries.",image:"happy.jpg"},
+ {id:"steve",name:"Steve",popupName:"Steve Rogers",actor:"Chris Evans",bio:"Former Captain America. He seems to remember the events of Doomsday in the Battleworld.",image:"steve.jpg"},
+ {id:"charles",name:"Charles",popupName:"Charles Xavier",actor:"James McAvoy",bio:"A.K.A. Professor X, founder of the X-Men.",image:"charles.jpg"},
+ {id:"shuri",name:"Shuri",actor:"Letitia Wright",bio:"A.K.A. Black Panther, Princess of Wakanda.",image:"shuri.jpg"},
+ {id:"herbie",name:"H.E.R.B.I.E.",actor:"Matthew Wood",bio:"The Fantastic Four’s robotic assistant.",image:"herbie.jpg"},
+ {id:"wong",name:"Wong",actor:"Benedict Wong",bio:"The current Sorcerer Supreme.",image:"wong.jpg"},
+ {id:"laura",name:"Laura",popupName:"Laura Kinney",actor:"Dafne Keen",bio:"A.K.A. X-23, a Wolverine clone.",image:"laura.jpg"},
+ {id:"ben",name:"Ben",popupName:"Ben Grimm",actor:"Ebon Moss-Bachrach",bio:"A.K.A. The Thing, member of the Fantastic Four.",image:"ben.jpg"},
+ {id:"nebula",name:"Nebula",actor:"Karen Gillan",bio:"Thanos' adoptive daughter, former member of the Guardians of the Galaxy.",image:"nebula.jpg"},
+ {id:"jarvis",name:"Jarvis",popupName:"Edwin Jarvis",actor:"James D'Arcy",bio:"Tony Stark's first AI assistant.",image:"jarvis.jpg"},
+ {id:"frank",name:"Frank",popupName:"Frank Castle",actor:"Jon Bernthal",bio:"A.K.A. The Punisher.",image:"frank.jpg"},
+ {id:"eddie",name:"Eddie",popupName:"Eddie Brock",actor:"Tom Hardy",bio:"Former Venom's host.",image:"eddie.jpg"},
+ {id:"reed",name:"Reed",popupName:"Reed Richards",actor:"Pedro Pascal",bio:"A.K.A. Mr. Fantastic, leader of the Fantastic Four.",image:"reed.jpg"},
+ {id:"bob",name:"Bob",popupName:"Bob Reynolds",actor:"Lewis Pullman",bio:"A.K.A. Sentry.",image:"bob.jpg"},
+ {id:"pepper",name:"Pepper",popupName:"Pepper Potts",actor:"Gwyneth Paltrow",bio:"CEO of Stark Industries.",image:"pepper.jpg"},
+ {id:"raven",name:"Raven",popupName:"Raven Darkhölme",actor:"Rebecca Romijn",bio:"A.K.A. Mystique.",image:"raven.jpg"},
+ {id:"mj",name:"MJ",popupName:"Michelle Jones",actor:"Zendaya",bio:"Peter Parker's ex-girlfriend.",image:"mj.jpg"},
+ {id:"ned",name:"Ned",popupName:"Ned Leeds",actor:"Jacob Batalon",bio:"Peter Parker's former best friend.",image:"ned.jpg"},
+ {id:"wanda",name:"Wanda",popupName:"Wanda Maximoff",actor:"Elizabeth Olsen",bio:"A.K.A. Scarlet Witch.",image:"wanda.jpg"},
+ {id:"hank",name:"Hank",popupName:"Hank McCoy",actor:"Kelsey Grammer",bio:"A.K.A. Beast, member of the X-Men. This character died in Doomsday.",alreadyDead:true,image:"hank.jpg"},
+ {id:"mobius",name:"Mobius",popupName:"Mobius M. Mobius",actor:"Owen Wilson",bio:"TVA agent and analyst.",image:"mobius.jpg"},
+ {id:"morgan",name:"Morgan",popupName:"Morgan Stark",actor:"Lexi Rabe",bio:"Tony Stark's daughter.",image:"morgan.jpg"},
+ {id:"johann",name:"Johann",popupName:"Johann Schmidt",actor:"Ross Marquand",bio:"A.K.A. Red Skull, the Soul Stone's keeper.",image:"johann.jpg"},
+ {id:"otto",name:"Otto",popupName:"Otto Octavius",actor:"Alfred Molina",bio:"A.K.A. Doctor Octopus.",image:"otto.jpg"},
+ {id:"norman",name:"Norman",popupName:"Norman Osborn",actor:"Willem Dafoe",bio:"A.K.A. Green Goblin.",image:"norman.jpg"},
+ {id:"thor",name:"Thor",popupName:"Thor Odinson",actor:"Chris Hemsworth",bio:"The God of Thunder. This character died in Doomsday.",alreadyDead:true,image:"thor.jpg"},
+ {id:"mbaku",name:"M'Baku",actor:"Winston Duke",bio:"Leader of the Jabari tribe, the current King of Wakanda.",image:"mbaku.jpg"},
+ {id:"jean",name:"Jean",popupName:"Jean Grey",actor:"Sadie Sink",bio:"Psychic mutant.",image:"jean.jpg"},
+ {id:"stephen",name:"Stephen",popupName:"Stephen Strange",actor:"Benedict Cumberbatch",bio:"A.K.A. Doctor Strange, the former Sorcerer Supreme.",image:"stephen.jpg"},
+ {id:"okoye",name:"Okoye",actor:"Danai Gurira",bio:"Member of Wakanda's Midnight Angels, former General of the Dora Milaje.",image:"okoye.jpg"},
+ {id:"sam-w",name:"Sam W.",popupName:"Sam Wilson",actor:"Anthony Mackie",bio:"The current Captain America, leader of the Avengers.",image:"sam-w.jpg"},
+ {id:"kurt",name:"Kurt",popupName:"Kurt Wagner",actor:"Alan Cumming",bio:"A.K.A. Nightcrawler, and member of the X-Men. This character died in Doomsday.",alreadyDead:true,image:"kurt.jpg"},
+ {id:"matt",name:"Matt",popupName:"Matt Murdock",actor:"Charlie Cox",bio:"A.K.A. Daredevil, the Devil of Hell's Kitchen, member of the Defenders.",image:"matt.jpg"},
+ {id:"mephisto",name:"Mephisto",actor:"Sacha Baron Cohen",bio:"Extradimensional demon lord.",image:"mephisto.jpg"},
+ {id:"coulson",name:"Coulson",popupName:"Phil Coulson",actor:"Clark Gregg",bio:"Agent of S.H.I.E.L.D.",image:"coulson.jpg"},
+ {id:"walker",name:"Walker",popupName:"John Walker",actor:"Wyatt Russell",bio:"A.K.A. U.S. Agent, former Captain America, and member of the New Avengers.",image:"walker.jpg"},
+ {id:"ava",name:"Ava",popupName:"Ava Starr",actor:"Hannah John-Kamen",bio:"A.K.A. Ghost, member of the New Avengers.",image:"ava.jpg"},
+ {id:"rogue",name:"Rogue",actor:"Inde Navarrete",bio:"Member of the X-Men.",image:"rogue.jpg"},
+ {id:"ultron",name:"Ultron",actor:"James Spader",bio:"Genocidal AI, father of the Vision.",image:"ultron.jpg"},
+ {id:"jessica",name:"Jessica",popupName:"Jessica Jones",actor:"Krysten Ritter",bio:"Private investigator, member of the Defenders.",image:"jessica.jpg"},
+ {id:"shang-chi",name:"Shang-Chi",popupName:"Xu Shang-Chi",actor:"Simu Liu",bio:"Wielder of the Ten Rings, member of the Avengers.",image:"shang-chi.jpg"},
+ {id:"kate",name:"Kate",popupName:"Kate Bishop",actor:"Hailee Steinfeld",bio:"Hawkeye's apprentice.",image:"kate.jpg"},
+ {id:"carol",name:"Carol",popupName:"Carol Danvers",actor:"Brie Larson",bio:"A.K.A. Captain Marvel, member of the Avengers.",image:"carol.jpg"},
+ {id:"norrin",name:"Norrin",popupName:"Norrin Radd",actor:"Doug Jones",bio:"A.K.A. the Silver Surfer, the herald of Galactus.",image:"norrin.jpg"},
+ {id:"miles",name:"Miles",popupName:"Miles Morales",actor:"Shameik Moore",bio:"A.K.A. Spider-Man.",image:"miles.jpg"},
+ {id:"yelena",name:"Yelena",popupName:"Yelena Belova",actor:"Florence Pugh",bio:"A.K.A. Black Widow, leader of the New Avengers.",image:"yelena.jpg"},
+ {id:"kamala",name:"Kamala",popupName:"Kamala Khan",actor:"Iman Vellani",bio:"A.K.A. Ms. Marvel.",image:"kamala.jpg"},
+ {id:"peter-q",name:"Peter Q.",popupName:"Peter Quill",actor:"Chris Pratt",bio:"A.K.A. Star-Lord, former leader of the Guardians of the Galaxy.",image:"peter-q.jpg"},
+ {id:"scott-l",name:"Scott L.",popupName:"Scott Lang",actor:"Paul Rudd",bio:"A.K.A. Ant-Man, member of the Avengers. This character died in Doomsday.",alreadyDead:true,image:"scott-l.jpg"},
+ {id:"namor",name:"Namor",actor:"Tenoch Huerta",bio:"Ruler of Talokan.",image:"namor.jpg"},
+ {id:"rhodes",name:"Rhodes",popupName:"James Rhodes",actor:"Don Cheadle",bio:"A.K.A. War Machine, member of the Avengers.",image:"rhodes.jpg"},
+ {id:"remy",name:"Remy",popupName:"Remy LeBeau",actor:"Channing Tatum",bio:"A.K.A. Gambit, member of the X-Men.",image:"remy.jpg"},
+ {id:"logan",name:"Logan",popupName:"James Howlett",actor:"Hugh Jackman",bio:"A.K.A. Wolverine, member of the X.Men.",image:"logan.jpg"},
+ {id:"bruce",name:"Bruce",popupName:"Bruce Banner",actor:"Mark Ruffalo",bio:"A.K.A. the Hulk.",image:"bruce.jpg"},
+ {id:"peggy",name:"Peggy",popupName:"Peggy Carter",actor:"Hayley Atwell",bio:"Founder of S.H.I.E.L.D.",image:"peggy.jpg"},
+ {id:"wade",name:"Wade",popupName:"Wade Wilson",actor:"Ryan Reynolds",bio:"A.K.A. Deadpool.",image:"wade.jpg"},
+ {id:"clint",name:"Clint",popupName:"Clint Barton",actor:"Jeremy Renner",bio:"A.K.A. Hawkeye.",image:"clint.jpg"},
+ {id:"blade",name:"Blade",actor:"Wesley Snipes",bio:"Vampire hunter, a Daywalker.",image:"blade.jpg"},
+ {id:"loki",name:"Loki",popupName:"Loki Laufeyson",actor:"Tom Hiddleston",bio:"The God of Stories. This character died in Doomsday.",alreadyDead:true,image:"loki.jpg"},
+ {id:"peter-1",name:"Peter 1",popupName:"Peter Parker (1)",actor:"Tom Holland",bio:"A.K.A. Spider-Man.",image:"peter-1.jpg"},
+ {id:"nick",name:"Nick",popupName:"Nick Fury",actor:"Samuel L. Jackson",bio:"Head of S.A.B.E.R.",image:"nick.jpg"},
+ {id:"johnny-s",name:"Johnny S.",popupName:"Johnny Storm",actor:"Joseph Quinn",bio:"A.K.A. Human Torch, member of the Fantastic Four.",image:"johnny-s.jpg"},
+ {id:"peter-2",name:"Peter 2",popupName:"Peter Parker (2)",actor:"Tobey Maguire",bio:"A.K.A. the Friendly Neighborhood Spider-Man. It is rumoured that the one we saw die in Doomsday was a variant of this one.",image:"peter-2.jpg"},
+ {id:"gamora",name:"Gamora",actor:"Zoe Saldaña",bio:"Thanos' adoptive daughter, member of the Ravagers.",image:"gamora.jpg"},
+ {id:"alexei",name:"Alexei",popupName:"Alexei Shostakov",actor:"David Harbour",bio:"A.K.A. Red Guardian, Yelena's adoptive father, and member of the New Avengers.",image:"alexei.jpg"},
+ {id:"peter-3",name:"Peter 3",popupName:"Peter Parker (3)",actor:"Andrew Garfield",bio:"A.K.A. the Amazing Spider-Man.",image:"peter-3.jpg"},
+ {id:"drax",name:"Drax",popupName:"Drax the Destroyer",actor:"Dave Bautista",bio:"Former member of the Guardians of the Galaxy.",image:"drax.jpg"},
+ {id:"bucky",name:"Bucky",popupName:"Bucky Barnes",actor:"Sebastian Stan",bio:"A.K.A. the Winter Soldier, member of the New Avengers.",image:"bucky.jpg"},
+ {id:"erik",name:"Erik",popupName:"Erik Lehnsherr",actor:"Ian McKellen",bio:"A.K.A. Magneto.",image:"erik.jpg"},
+ {id:"love",name:"Love",actor:"India Rose Hemsworth",bio:"Thor's adoptive daughter.",image:"love.jpg"},
+ {id:"emil",name:"Emil",popupName:"Emil Blonsky",actor:"Tim Roth",bio:"A.K.A. the Abomination.",image:"emil.jpg"},
+ {id:"kang",name:"Kang",popupName:"Kang the Conqueror",actor:"Jonathan Majors",bio:"Time traveller, distant descendant of Reed Richards.",image:"kang.jpg"},
+ {id:"johnny-b",name:"Johnny B.",popupName:"Johnny Blaze",actor:"Ryan Gosling",bio:"A.K.A. Ghost Rider.",image:"johnny-b.jpg"},
+ {id:"rocket",name:"Rocket",popupName:"Rocket Raccoon",actor:"Bradley Cooper",bio:"The current leader of the Guardians of the Galaxy.",image:"rocket.jpg"},
+ {id:"nathan",name:"Nathan",popupName:"Nathan Summers",actor:"Josh Brolin",bio:"A.K.A. Cable, Cyclops and Jean Grey's son from the future.",image:"nathan.jpg"},
+ {id:"thanos",name:"Thanos",actor:"Josh Brolin",bio:"The Mad Titan.",image:"thanos.jpg"},
+ {id:"gwen",name:"Gwen",popupName:"Gwen Stacy",actor:"Hailee Steinfeld",bio:"A.K.A. Spider-Woman.",image:"gwen.jpg"},
+ {id:"agatha",name:"Agatha",popupName:"Agatha Harkness",actor:"Kathryn Hahn",bio:"A.K.A. Agnes, dark witch.",image:"agatha.jpg"},
+];
+const KEY="dooms-secret-wars-list-v1";let predictions={};try{predictions=JSON.parse(localStorage.getItem(KEY)||"{}")}catch{}
+let active=null,pending="",extraNames=[];
+try{extraNames=JSON.parse(localStorage.getItem(KEY+"-extras")||"[]")}catch{}
+const list=document.getElementById("list"),backdrop=document.getElementById("backdrop"),save=document.getElementById("save");
+const outcomes=c=>c.alreadyDead?["Will revive","Will stay dead"]:["Dies but revives later","Dies and stays dead","Won't die"];
+function render(){
+ list.innerHTML="";
+ characters.forEach(c=>{
+  const row=document.createElement("div");row.className="entry";
+  if(c.alreadyDead||predictions[c.id])row.classList.add("scratched");
+  if(c.alreadyDead)row.classList.add("dead");
+  if(predictions[c.id])row.classList.add("predicted");
+  const b=document.createElement("button");b.type="button";b.textContent=c.name;
+  b.addEventListener("click",()=>openCharacter(c));
+  const status=document.createElement("span");status.className="status";status.textContent="FATE SEALED";
+  row.append(b,status);list.append(row);
+ });
+ renderExtras();
+}
+function renderExtras(){
+ const box=document.getElementById("extraList");box.innerHTML="";
+ extraNames.forEach((name,index)=>{
+  const chip=document.createElement("span");chip.className="extra-chip";
+  const label=document.createElement("span");label.textContent=name;
+  const remove=document.createElement("button");remove.type="button";remove.textContent="×";remove.setAttribute("aria-label","Remove "+name);
+  remove.addEventListener("click",()=>{extraNames.splice(index,1);localStorage.setItem(KEY+"-extras",JSON.stringify(extraNames));renderExtras()});
+  chip.append(label,remove);box.append(chip);
+ });
+}
+function openCharacter(c){active=c;pending=predictions[c.id]||"";document.getElementById("modalName").textContent=c.popupName||c.name;document.getElementById("actor").textContent=c.actor||"Actor not specified";document.getElementById("bio").textContent=c.bio||"Character information can be added in the character list.";const p=document.getElementById("portrait");p.innerHTML="";if(c.image){const img=document.createElement("img");img.src=c.image;img.alt=c.name+" portrait";img.style="width:100%;height:100%;object-fit:cover";img.onerror=()=>{p.textContent="IMAGE NOT FOUND\nCheck path: "+c.image;p.style.whiteSpace="pre-wrap"};p.append(img)}else{p.textContent="CHARACTER IMAGE GOES HERE";p.style.whiteSpace="normal";}const box=document.getElementById("options");box.innerHTML="";outcomes(c).forEach(value=>{const label=document.createElement("label");label.className="option";const input=document.createElement("input");input.type="radio";input.name="fate";input.value=value;input.checked=value===pending;input.addEventListener("change",()=>{pending=value;save.disabled=false});const span=document.createElement("span");span.textContent=value;label.append(input,span);box.append(label)});save.disabled=!pending;backdrop.classList.add("open")}
+function close(){backdrop.classList.remove("open");active=null}
+function persist(){localStorage.setItem(KEY,JSON.stringify(predictions))}
+save.addEventListener("click",()=>{if(!active||!pending)return;predictions[active.id]=pending;persist();render();close()});
+document.getElementById("clear").addEventListener("click",()=>{if(!active)return;delete predictions[active.id];persist();render();close()});
+document.getElementById("close").addEventListener("click",close);backdrop.addEventListener("click",e=>{if(e.target===backdrop)close()});document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+document.getElementById("extraForm").addEventListener("submit",e=>{
+ e.preventDefault();const field=document.getElementById("extraName");const name=field.value.trim();
+ if(!name)return;
+ if(!extraNames.some(existing=>existing.toLowerCase()===name.toLowerCase()))extraNames.push(name);
+ localStorage.setItem(KEY+"-extras",JSON.stringify(extraNames));field.value="";renderExtras();field.focus();
+});
+document.getElementById("exportBtn").addEventListener("click",()=>{
+ const lines=[
+  "DOOM'S SECRET WARS LIST",
+  "=======================",
+  "",
+  "FATE PREDICTIONS",
+  "----------------"
+ ];
+ characters.forEach(c=>{
+  const fate=predictions[c.id]||"Undecided";
+  const displayName=c.popupName||c.name;
+  lines.push(`${c.name}${displayName!==c.name?" ("+displayName+")":""}`);
+  if(c.actor)lines.push(`Actor: ${c.actor}`);
+  lines.push(`Prediction: ${c.alreadyDead?"Already dead — ":""}${fate}`);
+  lines.push("");
+ });
+ lines.push("ADDITIONAL CHARACTERS I THINK WILL APPEAR");
+ lines.push("-----------------------------------------");
+ if(extraNames.length)extraNames.forEach(name=>lines.push(`- ${name}`));
+ else lines.push("None added.");
+ lines.push("");
+ lines.push("Saved from Doom's Secret Wars List.");
+ const blob=new Blob([lines.join("\r\n")],{type:"text/plain;charset=utf-8"});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement("a");
+ a.href=url;
+ a.download="dooms-secret-wars-predictions.txt";
+ document.body.append(a);
+ a.click();
+ a.remove();
+ URL.revokeObjectURL(url);
+});
+render();
+</script>
+</body></html>
